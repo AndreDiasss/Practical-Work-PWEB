@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Ficha7.props" />
+</Project>

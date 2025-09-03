@@ -1,0 +1,121 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\GestaoLoja.bundle.scp.css",
+      "PackagePath": "staticwebassets\\GestaoLoja.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\categorias\\acess_h.jpg",
+      "PackagePath": "staticwebassets\\img\\categorias\\acess_h.jpg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\categorias\\acess_m.jpg",
+      "PackagePath": "staticwebassets\\img\\categorias\\acess_m.jpg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\categorias\\baixo_h.jpg",
+      "PackagePath": "staticwebassets\\img\\categorias\\baixo_h.jpg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\categorias\\baixo_m.jpg",
+      "PackagePath": "staticwebassets\\img\\categorias\\baixo_m.jpg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\categorias\\cima_h.jpeg",
+      "PackagePath": "staticwebassets\\img\\categorias\\cima_h.jpeg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\categorias\\cima_m.jpg",
+      "PackagePath": "staticwebassets\\img\\categorias\\cima_m.jpg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\categorias\\interior_h.jpeg",
+      "PackagePath": "staticwebassets\\img\\categorias\\interior_h.jpeg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\categorias\\interior_m.jpg",
+      "PackagePath": "staticwebassets\\img\\categorias\\interior_m.jpg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\feminino\\calcas1_m.jpeg",
+      "PackagePath": "staticwebassets\\img\\feminino\\calcas1_m.jpeg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\feminino\\camisa1_m.jpg",
+      "PackagePath": "staticwebassets\\img\\feminino\\camisa1_m.jpg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\feminino\\leggings1_m.jpeg",
+      "PackagePath": "staticwebassets\\img\\feminino\\leggings1_m.jpeg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\feminino\\mala1_m.jpeg",
+      "PackagePath": "staticwebassets\\img\\feminino\\mala1_m.jpeg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\feminino\\top1_m.jpg",
+      "PackagePath": "staticwebassets\\img\\feminino\\top1_m.jpg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\home_bg.jpeg",
+      "PackagePath": "staticwebassets\\img\\home_bg.jpeg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\masculino\\calcas1.jpg",
+      "PackagePath": "staticwebassets\\img\\masculino\\calcas1.jpg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\masculino\\calcas2.jpeg",
+      "PackagePath": "staticwebassets\\img\\masculino\\calcas2.jpeg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\masculino\\camisa1.jpeg",
+      "PackagePath": "staticwebassets\\img\\masculino\\camisa1.jpeg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\masculino\\pulseira1_h.jpeg",
+      "PackagePath": "staticwebassets\\img\\masculino\\pulseira1_h.jpeg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\masculino\\tshirt1.jpeg",
+      "PackagePath": "staticwebassets\\img\\masculino\\tshirt1.jpeg"
+    },
+    {
+      "Id": "C:\\Projetos\\TP_B\\GestaoLoja\\wwwroot\\img\\relogio.png",
+      "PackagePath": "staticwebassets\\img\\relogio.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GestaoLoja.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.GestaoLoja.props",
+      "PackagePath": "build\\GestaoLoja.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.GestaoLoja.props",
+      "PackagePath": "buildMultiTargeting\\GestaoLoja.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.GestaoLoja.props",
+      "PackagePath": "buildTransitive\\GestaoLoja.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

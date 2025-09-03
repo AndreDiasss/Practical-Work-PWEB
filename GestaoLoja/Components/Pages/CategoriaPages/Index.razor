@@ -1,0 +1,43 @@
+﻿@page "/categorias"
+@using Microsoft.EntityFrameworkCore
+@using Microsoft.AspNetCore.Components.QuickGrid
+@using GestaoLoja.Entities
+@using GestaoLoja.Data
+@implements IAsyncDisposable
+@inject IDbContextFactory<GestaoLoja.Data.ApplicationDbContext> DbFactory
+
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize(Roles = "Admin, Gestor")]
+
+<PageTitle>Categorias</PageTitle>
+
+<h1>Categorias</h1>
+
+<p>
+    <a href="categorias/create">Criar Nova</a>
+</p>
+
+<QuickGrid Class="table" Items="context.Categorias">
+    <TemplateColumn Context="categoria">
+        <img src="/img/@categoria.UrlImagem" alt="Imagem do Produto" style="max-width: 100px; max-height: 100px;" />
+    </TemplateColumn>
+    <PropertyColumn Property="categoria => categoria.Nome" />
+    <PropertyColumn Property="categoria => categoria.Ordem" />
+
+    <TemplateColumn Context="categoria">
+        <a href="@($"categorias/edit?id={categoria.Id}")">Edit</a> |
+        <a href="@($"categorias/details?id={categoria.Id}")">Details</a> |
+        <a href="@($"categorias/delete?id={categoria.Id}")">Delete</a>
+    </TemplateColumn>
+</QuickGrid>
+
+@code {
+    private ApplicationDbContext context = default!;
+
+    protected override void OnInitialized()
+    {
+        context = DbFactory.CreateDbContext();
+    }
+
+    public async ValueTask DisposeAsync() => await context.DisposeAsync();
+}

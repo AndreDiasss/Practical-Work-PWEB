@@ -1,0 +1,53 @@
+﻿@page "/modosentrega/create"
+@using Microsoft.EntityFrameworkCore
+@using GestaoLoja.Entities
+@inject IDbContextFactory<GestaoLoja.Data.ApplicationDbContext> DbFactory
+@inject NavigationManager NavigationManager
+
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize(Roles = "Admin, Gestor")]
+
+<PageTitle>Registar Modo de Entrega</PageTitle>
+
+<h1>Modos de Entrega</h1>
+
+<h2>Registo de Modo de Entrega</h2>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <EditForm method="post" Model="modoEntrega" OnValidSubmit="AddModoEntrega" FormName="createModo" Enhance>
+            <DataAnnotationsValidator />
+            <ValidationSummary class="text-danger" role="alert"/>
+            <div class="mb-3">
+                <label for="nome" class="form-label">Nome:</label> 
+                <InputText id="nome" @bind-Value="modoEntrega.Nome" class="form-control" aria-required="true"/> 
+                <ValidationMessage For="() => modoEntrega.Nome" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="detalhe" class="form-label">Detalhe:</label> 
+                <InputText id="detalhe" @bind-Value="modoEntrega.Detalhe" class="form-control" /> 
+                <ValidationMessage For="() => modoEntrega.Detalhe" class="text-danger" /> 
+            </div>        
+            <button type="submit" class="btn btn-primary">Create</button>
+        </EditForm>
+    </div>
+</div>
+
+<div>
+    <a href="/modosentrega">Back to List</a>
+</div>
+
+@code {
+    [SupplyParameterFromForm]
+    private ModoEntrega modoEntrega { get; set; } = new();
+
+
+
+    private async Task AddModoEntrega()
+    {
+        using var context = DbFactory.CreateDbContext();
+        context.ModosEntrega.Add(modoEntrega);
+        await context.SaveChangesAsync();
+        NavigationManager.NavigateTo("/modosentrega");
+    }
+}

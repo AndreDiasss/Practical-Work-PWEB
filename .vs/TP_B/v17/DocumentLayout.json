@@ -1,0 +1,789 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projetos\\TP_B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\repositories\\carrinhorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\repositories\\carrinhorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\controllers\\acccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\controllers\\acccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\entities\\modoentrega.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\entities\\modoentrega.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\entities\\itemcarrinhocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\entities\\itemcarrinhocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\controllers\\carrinhocompracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\controllers\\carrinhocompracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE880FE4-D9D0-4442-A9CB-1340624EEA38}|RCLProdutos\\RCLProdutos.csproj|c:\\projetos\\tp_b\\rclprodutos\\services\\interfaces\\icardsutilsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE880FE4-D9D0-4442-A9CB-1340624EEA38}|RCLProdutos\\RCLProdutos.csproj|solutionrelative:rclprodutos\\services\\interfaces\\icardsutilsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE880FE4-D9D0-4442-A9CB-1340624EEA38}|RCLProdutos\\RCLProdutos.csproj|c:\\projetos\\tp_b\\rclprodutos\\services\\interfaces\\isliderutilsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE880FE4-D9D0-4442-A9CB-1340624EEA38}|RCLProdutos\\RCLProdutos.csproj|solutionrelative:rclprodutos\\services\\interfaces\\isliderutilsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|c:\\projetos\\tp_b\\rclcomum\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|solutionrelative:rclcomum\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\services\\apiservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\services\\apiservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\services\\iapiservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\services\\iapiservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\services\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\services\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\dto\\itemcarrinhocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\dto\\itemcarrinhocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\dto\\imagemperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\dto\\imagemperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\dto\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\dto\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|c:\\projetos\\tp_b\\rclcomum\\shared\\navlogincomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|solutionrelative:rclcomum\\shared\\navlogincomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|c:\\projetos\\tp_b\\rclcomum\\shared\\locationcomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|solutionrelative:rclcomum\\shared\\locationcomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|c:\\projetos\\tp_b\\rclcomum\\shared\\headercomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|solutionrelative:rclcomum\\shared\\headercomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|c:\\projetos\\tp_b\\rclcomum\\shared\\btncarrinho.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|solutionrelative:rclcomum\\shared\\btncarrinho.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|c:\\projetos\\tp_b\\blazorapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|solutionrelative:blazorapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE880FE4-D9D0-4442-A9CB-1340624EEA38}|RCLProdutos\\RCLProdutos.csproj|c:\\projetos\\tp_b\\rclprodutos\\services\\cardsutilsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE880FE4-D9D0-4442-A9CB-1340624EEA38}|RCLProdutos\\RCLProdutos.csproj|solutionrelative:rclprodutos\\services\\cardsutilsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|c:\\projetos\\tp_b\\rclcomum\\shared\\btnregister.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|solutionrelative:rclcomum\\shared\\btnregister.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|c:\\projetos\\tp_b\\rclcomum\\shared\\btnlogin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09EB16EE-ED4A-4E62-8EF9-1063C6E3F8FA}|RCLComum\\RCLComum.csproj|solutionrelative:rclcomum\\shared\\btnlogin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\shared\\pagcarrinho.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\shared\\pagcarrinho.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\shared\\paglogin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\shared\\paglogin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|c:\\projetos\\tp_b\\rcl\\shared\\pagregister.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1B2E6FA7-FF75-4D29-92EA-0F95D5AEC92C}|RCL\\RCLAPI.csproj|solutionrelative:rcl\\shared\\pagregister.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|c:\\projetos\\tp_b\\blazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|solutionrelative:blazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|c:\\projetos\\tp_b\\blazorapp\\pages\\registar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|solutionrelative:blazorapp\\pages\\registar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|c:\\projetos\\tp_b\\blazorapp\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|solutionrelative:blazorapp\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|c:\\projetos\\tp_b\\blazorapp\\pages\\compras.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|solutionrelative:blazorapp\\pages\\compras.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|c:\\projetos\\tp_b\\blazorapp\\pages\\homepage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|solutionrelative:blazorapp\\pages\\homepage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE880FE4-D9D0-4442-A9CB-1340624EEA38}|RCLProdutos\\RCLProdutos.csproj|c:\\projetos\\tp_b\\rclprodutos\\shared\\slider\\slidercomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DE880FE4-D9D0-4442-A9CB-1340624EEA38}|RCLProdutos\\RCLProdutos.csproj|solutionrelative:rclprodutos\\shared\\slider\\slidercomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|c:\\projetos\\tp_b\\blazorapp\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|solutionrelative:blazorapp\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|c:\\projetos\\tp_b\\blazorapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|solutionrelative:blazorapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|c:\\projetos\\tp_b\\blazorapp\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D2A4244-1C97-4708-BA1B-D051D77989AE}|BlazorApp\\BlazorApp.csproj|solutionrelative:blazorapp\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|c:\\projetos\\tp_b\\apirestfull\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5AC37C95-5ED7-4FA2-B2B2-E52575DEEF72}|APIRestFull\\APIRestFull.csproj|solutionrelative:apirestfull\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 242,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Program.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Program.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Program.cs",
+              "RelativeToolTip": "APIRestFull\\Program.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:07:33.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CarrinhoRepository.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Repositories\\CarrinhoRepository.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Repositories\\CarrinhoRepository.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Repositories\\CarrinhoRepository.cs",
+              "RelativeToolTip": "APIRestFull\\Repositories\\CarrinhoRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:06:31.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccController.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Controllers\\AccController.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Controllers\\AccController.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Controllers\\AccController.cs",
+              "RelativeToolTip": "APIRestFull\\Controllers\\AccController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAIAwwCoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T15:58:36.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "APIRestFull\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:01:14.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "APIRestFull\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:01:15.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Entities\\Categoria.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Entities\\Categoria.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Entities\\Categoria.cs",
+              "RelativeToolTip": "APIRestFull\\Entities\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:06:20.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "APIRestFull\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T10:10:03.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Models\\Login.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Models\\Login.cs",
+              "RelativeToolTip": "APIRestFull\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:06:24.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Models\\UserRole.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Models\\UserRole.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Models\\UserRole.cs",
+              "RelativeToolTip": "APIRestFull\\Models\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:06:27.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Models\\Register.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Models\\Register.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Models\\Register.cs",
+              "RelativeToolTip": "APIRestFull\\Models\\Register.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:06:25.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ModoEntrega.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Entities\\ModoEntrega.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Entities\\ModoEntrega.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Entities\\ModoEntrega.cs",
+              "RelativeToolTip": "APIRestFull\\Entities\\ModoEntrega.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:06:22.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ItemCarrinhoCompra.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Entities\\ItemCarrinhoCompra.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Entities\\ItemCarrinhoCompra.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Entities\\ItemCarrinhoCompra.cs",
+              "RelativeToolTip": "APIRestFull\\Entities\\ItemCarrinhoCompra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:06:21.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "APIRestFull\\Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:02:58.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CarrinhoCompraController.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Controllers\\CarrinhoCompraController.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Controllers\\CarrinhoCompraController.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Controllers\\CarrinhoCompraController.cs",
+              "RelativeToolTip": "APIRestFull\\Controllers\\CarrinhoCompraController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:02:50.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "APIRestFull\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "APIRestFull\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T16:02:47.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppConfig.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\AppConfig.cs",
+              "RelativeDocumentMoniker": "RCL\\AppConfig.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\AppConfig.cs",
+              "RelativeToolTip": "RCL\\AppConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T17:33:18.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLComum\\_Imports.razor",
+              "RelativeDocumentMoniker": "RCLComum\\_Imports.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLComum\\_Imports.razor",
+              "RelativeToolTip": "RCLComum\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T12:06:41.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISliderUtilsServices.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLProdutos\\Services\\Interfaces\\ISliderUtilsServices.cs",
+              "RelativeDocumentMoniker": "RCLProdutos\\Services\\Interfaces\\ISliderUtilsServices.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLProdutos\\Services\\Interfaces\\ISliderUtilsServices.cs",
+              "RelativeToolTip": "RCLProdutos\\Services\\Interfaces\\ISliderUtilsServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T12:06:45.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ICardsUtilsServices.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLProdutos\\Services\\Interfaces\\ICardsUtilsServices.cs",
+              "RelativeDocumentMoniker": "RCLProdutos\\Services\\Interfaces\\ICardsUtilsServices.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLProdutos\\Services\\Interfaces\\ICardsUtilsServices.cs",
+              "RelativeToolTip": "RCLProdutos\\Services\\Interfaces\\ICardsUtilsServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T12:06:43.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\_Imports.razor",
+              "RelativeDocumentMoniker": "RCL\\_Imports.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\_Imports.razor",
+              "RelativeToolTip": "RCL\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T11:42:00.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApiServices.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\Services\\ApiServices.cs",
+              "RelativeDocumentMoniker": "RCL\\Services\\ApiServices.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\Services\\ApiServices.cs",
+              "RelativeToolTip": "RCL\\Services\\ApiServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T17:22:17.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IApiServices.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\Services\\IApiServices.cs",
+              "RelativeDocumentMoniker": "RCL\\Services\\IApiServices.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\Services\\IApiServices.cs",
+              "RelativeToolTip": "RCL\\Services\\IApiServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T17:32:55.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\Services\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "RCL\\Services\\ApiResponse.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\Services\\ApiResponse.cs",
+              "RelativeToolTip": "RCL\\Services\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T17:22:14.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ItemCarrinhoCompra.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\DTO\\ItemCarrinhoCompra.cs",
+              "RelativeDocumentMoniker": "RCL\\DTO\\ItemCarrinhoCompra.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\DTO\\ItemCarrinhoCompra.cs",
+              "RelativeToolTip": "RCL\\DTO\\ItemCarrinhoCompra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T15:51:51.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ImagemPerfil.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\DTO\\ImagemPerfil.cs",
+              "RelativeDocumentMoniker": "RCL\\DTO\\ImagemPerfil.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\DTO\\ImagemPerfil.cs",
+              "RelativeToolTip": "RCL\\DTO\\ImagemPerfil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T17:33:08.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\DTO\\Categoria.cs",
+              "RelativeDocumentMoniker": "RCL\\DTO\\Categoria.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\DTO\\Categoria.cs",
+              "RelativeToolTip": "RCL\\DTO\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T17:33:06.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "NavLoginComponent.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\NavLoginComponent.razor",
+              "RelativeDocumentMoniker": "RCLComum\\Shared\\NavLoginComponent.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\NavLoginComponent.razor",
+              "RelativeToolTip": "RCLComum\\Shared\\NavLoginComponent.razor",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T12:06:13.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LocationComponent.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\LocationComponent.razor",
+              "RelativeDocumentMoniker": "RCLComum\\Shared\\LocationComponent.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\LocationComponent.razor",
+              "RelativeToolTip": "RCLComum\\Shared\\LocationComponent.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T12:06:10.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HeaderComponent.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\HeaderComponent.razor",
+              "RelativeDocumentMoniker": "RCLComum\\Shared\\HeaderComponent.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\HeaderComponent.razor",
+              "RelativeToolTip": "RCLComum\\Shared\\HeaderComponent.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T12:06:05.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\BlazorApp\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "BlazorApp\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\BlazorApp\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "BlazorApp\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T01:44:07.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CardsUtilsServices.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLProdutos\\Services\\CardsUtilsServices.cs",
+              "RelativeDocumentMoniker": "RCLProdutos\\Services\\CardsUtilsServices.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLProdutos\\Services\\CardsUtilsServices.cs",
+              "RelativeToolTip": "RCLProdutos\\Services\\CardsUtilsServices.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T12:06:47.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BtnCarrinho.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\BtnCarrinho.razor",
+              "RelativeDocumentMoniker": "RCLComum\\Shared\\BtnCarrinho.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\BtnCarrinho.razor",
+              "RelativeToolTip": "RCLComum\\Shared\\BtnCarrinho.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-23T17:33:22.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BtnRegister.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\BtnRegister.razor",
+              "RelativeDocumentMoniker": "RCLComum\\Shared\\BtnRegister.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\BtnRegister.razor",
+              "RelativeToolTip": "RCLComum\\Shared\\BtnRegister.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T12:06:03.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BtnLogin.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\BtnLogin.razor",
+              "RelativeDocumentMoniker": "RCLComum\\Shared\\BtnLogin.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLComum\\Shared\\BtnLogin.razor",
+              "RelativeToolTip": "RCLComum\\Shared\\BtnLogin.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T12:06:02.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PagCarrinho.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\Shared\\PagCarrinho.razor",
+              "RelativeDocumentMoniker": "RCL\\Shared\\PagCarrinho.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\Shared\\PagCarrinho.razor",
+              "RelativeToolTip": "RCL\\Shared\\PagCarrinho.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T12:05:35.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PagRegister.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\Shared\\PagRegister.razor",
+              "RelativeDocumentMoniker": "RCL\\Shared\\PagRegister.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\Shared\\PagRegister.razor",
+              "RelativeToolTip": "RCL\\Shared\\PagRegister.razor",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T11:42:23.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PagLogin.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCL\\Shared\\PagLogin.razor",
+              "RelativeDocumentMoniker": "RCL\\Shared\\PagLogin.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCL\\Shared\\PagLogin.razor",
+              "RelativeToolTip": "RCL\\Shared\\PagLogin.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T11:42:31.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\BlazorApp\\pages\\Login.razor",
+              "RelativeDocumentMoniker": "BlazorApp\\pages\\Login.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\BlazorApp\\pages\\Login.razor",
+              "RelativeToolTip": "BlazorApp\\pages\\Login.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T11:40:14.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Registar.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\BlazorApp\\pages\\Registar.razor",
+              "RelativeDocumentMoniker": "BlazorApp\\pages\\Registar.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\BlazorApp\\pages\\Registar.razor",
+              "RelativeToolTip": "BlazorApp\\pages\\Registar.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T11:40:17.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\BlazorApp\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorApp\\Program.cs",
+              "ToolTip": "C:\\Projetos\\TP_B\\BlazorApp\\Program.cs",
+              "RelativeToolTip": "BlazorApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T11:40:21.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Compras.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\BlazorApp\\pages\\Compras.razor",
+              "RelativeDocumentMoniker": "BlazorApp\\pages\\Compras.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\BlazorApp\\pages\\Compras.razor",
+              "RelativeToolTip": "BlazorApp\\pages\\Compras.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T11:25:34.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HomePage.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\BlazorApp\\pages\\HomePage.razor",
+              "RelativeDocumentMoniker": "BlazorApp\\pages\\HomePage.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\BlazorApp\\pages\\HomePage.razor",
+              "RelativeToolTip": "BlazorApp\\pages\\HomePage.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T11:39:06.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SliderComponent.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\RCLProdutos\\Shared\\Slider\\SliderComponent.razor",
+              "RelativeDocumentMoniker": "RCLProdutos\\Shared\\Slider\\SliderComponent.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\RCLProdutos\\Shared\\Slider\\SliderComponent.razor",
+              "RelativeToolTip": "RCLProdutos\\Shared\\Slider\\SliderComponent.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T11:40:00.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\APIRestFull\\appsettings.json",
+              "RelativeDocumentMoniker": "APIRestFull\\appsettings.json",
+              "ToolTip": "C:\\Projetos\\TP_B\\APIRestFull\\appsettings.json",
+              "RelativeToolTip": "APIRestFull\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-01-24T10:10:02.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\BlazorApp\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "BlazorApp\\Components\\Routes.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\BlazorApp\\Components\\Routes.razor",
+              "RelativeToolTip": "BlazorApp\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T01:44:46.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\BlazorApp\\Components\\App.razor",
+              "RelativeDocumentMoniker": "BlazorApp\\Components\\App.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\BlazorApp\\Components\\App.razor",
+              "RelativeToolTip": "BlazorApp\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T01:44:27.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Projetos\\TP_B\\BlazorApp\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "BlazorApp\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Projetos\\TP_B\\BlazorApp\\Components\\_Imports.razor",
+              "RelativeToolTip": "BlazorApp\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T01:44:14.815Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

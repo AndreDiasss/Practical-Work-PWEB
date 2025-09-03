@@ -1,0 +1,64 @@
+﻿@page "/categorias/create"
+@using Microsoft.EntityFrameworkCore
+@using GestaoLoja.Entities
+@inject IDbContextFactory<GestaoLoja.Data.ApplicationDbContext> DbFactory
+@inject NavigationManager NavigationManager
+
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize(Roles = "Admin, Gestor")]
+
+<PageTitle>Registar Categoria</PageTitle>
+
+<h1>Categorias</h1>
+
+<h2>Registar Categoria</h2>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <EditForm method="post" Model="categoria" OnValidSubmit="AddCategoria" FormName="create" Enhance>
+            <DataAnnotationsValidator />
+            <ValidationSummary class="text-danger" role="alert"/>
+            <div class="mb-3">
+                <label for="nome" class="form-label">Nome:</label> 
+                <InputText id="nome" @bind-Value="categoria.Nome" class="form-control" /> 
+                <ValidationMessage For="() => categoria.Nome" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="ordem" class="form-label">Ordem:</label> 
+                <InputNumber id="ordem" @bind-Value="categoria.Ordem" class="form-control" /> 
+                <ValidationMessage For="() => categoria.Ordem" class="text-danger" /> 
+            </div>        
+            <div class="mb-3">
+                <label for="urlimagem" class="form-label">UrlImagem:</label> 
+                <InputText id="urlimagem" @bind-Value="categoria.UrlImagem" class="form-control" /> 
+                <ValidationMessage For="() => categoria.UrlImagem" class="text-danger" /> 
+            </div>    
+            <!--
+            <div class="mb-3">
+                <label for="imagem" class="form-label">Imagem:</label> 
+                <InputText id="imagem" @bind-Value="Categoria.Imagem" class="form-control" /> 
+                <ValidationMessage For="() => Categoria.Imagem" class="text-danger" /> 
+            </div>     
+            -->
+            <button type="submit" class="btn btn-primary">Create</button>
+        </EditForm>
+    </div>
+</div>
+
+<div>
+    <a href="/categorias">Back to List</a>
+</div>
+
+@code {
+    [SupplyParameterFromForm]
+    private Categoria categoria { get; set; } = new();
+
+    // To protect from overposting attacks, see https://learn.microsoft.com/aspnet/core/blazor/forms/#mitigate-overposting-attacks.
+    private async Task AddCategoria()
+    {
+        using var context = DbFactory.CreateDbContext();
+        context.Categorias.Add(categoria);
+        await context.SaveChangesAsync();
+        NavigationManager.NavigateTo("/categorias");
+    }
+}

@@ -1,0 +1,42 @@
+﻿@page "/modosentrega"
+@using Microsoft.EntityFrameworkCore
+@using Microsoft.AspNetCore.Components.QuickGrid
+@using GestaoLoja.Entities
+@using GestaoLoja.Data
+@implements IAsyncDisposable
+@inject IDbContextFactory<GestaoLoja.Data.ApplicationDbContext> DbFactory
+
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize(Roles = "Admin, Gestor")]
+
+
+
+<PageTitle>Modos de Entrega</PageTitle>
+
+<h1>Modos de Entrega</h1>
+
+<p>
+    <a href="modosentrega/create">Criar Novo</a>
+</p>
+
+<QuickGrid Class="table" Items="context.ModosEntrega">
+    <PropertyColumn Property="modoentrega => modoentrega.Nome" />
+    <PropertyColumn Property="modoentrega => modoentrega.Detalhe" />
+
+    <TemplateColumn Context="modoentrega">
+        <a href="@($"modosentrega/edit?id={modoentrega.Id}")">Edit</a> |
+        <a href="@($"modosentrega/details?id={modoentrega.Id}")">Details</a> |
+        <a href="@($"modosentrega/delete?id={modoentrega.Id}")">Delete</a>
+    </TemplateColumn>
+</QuickGrid>
+
+@code {
+    private ApplicationDbContext context = default!;
+
+    protected override void OnInitialized()
+    {
+        context = DbFactory.CreateDbContext();
+    }
+
+    public async ValueTask DisposeAsync() => await context.DisposeAsync();
+}
